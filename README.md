@@ -10,6 +10,21 @@
 
 > **Demonstration video coming soon:** We are currently preparing the project demonstration video and will publish it on YouTube before the submission deadline. Until then, you can explore the live application using the demo login credentials provided with the project. We have designed the live demo with a story-driven walkthrough to help you follow the patient and doctor journeys and understand the platform's key workflows. You can also explore the working Cardano Preprod transactions and verify on-chain record integrity directly through the application.
 
+### Live demo login credentials
+
+For the synthetic-data EC2 demo, each role uses the same value for its username and password:
+
+| Role | Username | Password |
+|---|---|---|
+| Patient | `patient` | `patient` |
+| Doctor | `doctor` | `doctor` |
+| Network Admin | `admin` | `admin` |
+| Hospital Admin | `hospital` | `hospital` |
+| Security Auditor | `auditor` | `auditor` |
+| Researcher | `researcher` | `researcher` |
+
+The EC2 login page displays these credentials under **Demo login details**. These simple credentials are for the synthetic demo deployment only.
+
 **Version 0.13.0** · **Apache-2.0** · **Synthetic data only**
 
 Next.js · NestJS · PostgreSQL · Keycloak · Cardano Preprod · Midnight

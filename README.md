@@ -12,16 +12,16 @@
 
 ### Live demo login credentials
 
-For the synthetic-data EC2 demo, each role uses the same value for its username and password:
+For the synthetic-data EC2 demo, all roles use the shared password `LhcDemo2026!`:
 
 | Role | Username | Password |
 |---|---|---|
-| Patient | `patient` | `patient` |
-| Doctor | `doctor` | `doctor` |
-| Network Admin | `admin` | `admin` |
-| Hospital Admin | `hospital` | `hospital` |
-| Security Auditor | `auditor` | `auditor` |
-| Researcher | `researcher` | `researcher` |
+| Patient | `patient` | `LhcDemo2026!` |
+| Doctor | `doctor` | `LhcDemo2026!` |
+| Network Admin | `admin` | `LhcDemo2026!` |
+| Hospital Admin | `hospital` | `LhcDemo2026!` |
+| Security Auditor | `auditor` | `LhcDemo2026!` |
+| Researcher | `researcher` | `LhcDemo2026!` |
 
 The EC2 login page displays these credentials under **Demo login details**. These simple credentials are for the synthetic demo deployment only.
 

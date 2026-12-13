@@ -26,7 +26,7 @@ if grep -Eq '^EC2_ENABLE_DEMO_USERS=true[[:space:]]*$' "$ENV_FILE" && \
   grep -Eq '^RESEARCH_MODE=synthetic-demo[[:space:]]*$' "$ENV_FILE"; then
   for account in PATIENT:patient DOCTOR:doctor ADMIN:admin HOSPITAL:hospital AUDITOR:auditor RESEARCHER:researcher; do
     key="LHC_DEMO_${account%%:*}_PASSWORD"
-    value="${account#*:}"
+    value="LhcDemo2026!"
     if grep -q "^${key}=" "$ENV_FILE"; then
       sed -i "s|^${key}=.*|${key}=${value}|" "$ENV_FILE"
     else

@@ -1,22 +1,22 @@
-<div align="center">
-
 # LankaHealthChain
 
-### Healthcare interoperability with verifiable records and patient-controlled consent
+### Healthcare Interoperability with Verifiable Medical Records and Patient-Controlled Consent
 
-## 🚀 [Live Demo → https://13.202.85.161/](https://13.202.85.161/)
+<p align="center">
+  <strong>UniHack 2026 | Cardano + Midnight | Team BlockNova</strong>
+</p>
 
-## 🎥 [Watch the LankaHealthChain Demonstration Video on YouTube](https://youtu.be/REPLACE_WITH_YOUR_YOUTUBE_VIDEO_ID)
+<p align="center">
+  <a href="https://13.202.85.161/">🚀 Live Demo</a> |
+  <a href="https://youtu.be/REPLACE_WITH_YOUR_YOUTUBE_VIDEO_ID">🎥 Demonstration Video</a>
+  > **Demonstration video coming soon:** We are currently preparing the project demonstration video and will publish it on YouTube before the submission deadline. Until then, you can explore the live application using the demo login credentials provided with the project. We have designed the live demo with a story-driven walkthrough to help you follow the patient and doctor journeys and understand the platform's key workflows. You can also explore the working Cardano Preprod transactions and verify on-chain record integrity directly through the application.
+</p>
 
-> **Demonstration video coming soon:** We are currently preparing the project demonstration video and will publish it on YouTube before the submission deadline. Until then, you can explore the live application using the demo login credentials provided with the project. We have designed the live demo with a story-driven walkthrough to help you follow the patient and doctor journeys and understand the platform's key workflows. You can also explore the working Cardano Preprod transactions and verify on-chain record integrity directly through the application.
-
-**Version 0.13.0** · **Apache-2.0** · **Synthetic data only**
+**Version 0.13.0** · **Apache-2.0** · **Synthetic Data Only**
 
 Next.js · NestJS · PostgreSQL · Keycloak · Cardano Preprod · Midnight
 
-[Quick start](#quick-start) · [Architecture](#architecture) · [Cardano](#cardano-record-integrity) · [Midnight](#midnight-scoped-consent) · [Verification](#verification-status) · [Documentation](#documentation)
-
-</div>
+---
 
 ## Table of Contents
 

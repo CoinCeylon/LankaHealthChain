@@ -19,6 +19,22 @@ done
 
 cd "$APP_DIR"
 
+# Ensure the published synthetic demo credentials match the login page and README.
+# Keep this opt-in: installations that disable demo users retain their private credentials.
+if grep -Eq '^EC2_ENABLE_DEMO_USERS=true[[:space:]]*$' "$ENV_FILE" && \
+  grep -Eq '^CONSENT_MODE=local-demo[[:space:]]*$' "$ENV_FILE" && \
+  grep -Eq '^RESEARCH_MODE=synthetic-demo[[:space:]]*$' "$ENV_FILE"; then
+  for account in PATIENT:patient DOCTOR:doctor ADMIN:admin HOSPITAL:hospital AUDITOR:auditor RESEARCHER:researcher; do
+    key="LHC_DEMO_${account%%:*}_PASSWORD"
+    value="${account#*:}"
+    if grep -q "^${key}=" "$ENV_FILE"; then
+      sed -i "s|^${key}=.*|${key}=${value}|" "$ENV_FILE"
+    else
+      printf '%s=%s\\n' "$key" "$value" >> "$ENV_FILE"
+    fi
+  done
+fi
+
 if [ ! -f "$ENV_FILE" ]; then
   echo "ERROR: $APP_DIR/$ENV_FILE not found. Run scripts/deploy/setup-ec2-ubuntu.sh first." >&2
   exit 1

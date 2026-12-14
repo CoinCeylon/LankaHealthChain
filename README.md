@@ -6,9 +6,25 @@
 
 ## 🚀 [Live Demo → https://13.202.85.161/](https://13.202.85.161/)
 
-## 🎥 [Watch the LankaHealthChain Demonstration Video on YouTube](https://youtu.be/REPLACE_WITH_YOUR_YOUTUBE_VIDEO_ID)
 
-> **Demonstration video coming soon:** We are currently preparing the project demonstration video and will publish it on YouTube before the submission deadline. Until then, you can explore the live application using the demo login credentials provided with the project. We have designed the live demo with a story-driven walkthrough to help you follow the patient and doctor journeys and understand the platform's key workflows. You can also explore the working Cardano Preprod transactions and verify on-chain record integrity directly through the application.
+## 🎥 LankaHealthChain – Project Demonstration Videos
+
+Explore LankaHealthChain through two demonstration videos showcasing the platform's real-world use case and application workflows.
+
+### 1. Complete Project Demonstration – Storytelling & User Workflows
+
+[▶️ Watch the Full Project Demonstration on YouTube](https://youtu.be/-K9zvXYaXQA)
+
+A complete, story-driven demonstration of LankaHealthChain, presenting the real-world healthcare interoperability problem and how our solution addresses it. This video covers the project concept, patient and doctor journeys, cross-hospital medical record exchange, and the key features and workflows of the platform.
+
+### 2. Application User Workflow Demonstration
+
+[▶️ Watch the User Workflow Demonstration on YouTube](https://www.youtube.com/watch?v=dp93f7cYQ3s&t=158s)
+
+A focused walkthrough of the application's user workflows, demonstrating how patients, doctors, and other authorized users interact with the platform and use its core functionalities.
+
+**Explore the Live Application:** Use the demo login credentials provided in this repository to access the application and experience the implemented workflows firsthand. You can also explore the Cardano Preprod transactions and verify on-chain record integrity directly through the application.
+
 
 ### Live demo login credentials
 

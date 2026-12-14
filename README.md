@@ -19,7 +19,7 @@ A complete, story-driven demonstration of LankaHealthChain, presenting the real-
 
 ### 2. Application User Workflow Demonstration
 
-[▶️ Watch the User Workflow Demonstration on YouTube](https://www.youtube.com/watch?v=dp93f7cYQ3s&t=158s)
+[▶️ Watch the User Workflow Demonstration on YouTube](https://youtu.be/dp93f7cYQ3s?t=158)
 
 A focused walkthrough of the application's user workflows, demonstrating how patients, doctors, and other authorized users interact with the platform and use its core functionalities.
 
